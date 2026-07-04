@@ -1,2 +1,0 @@
-# AFTaleemAcademy-
-AF Taleem Academy 
